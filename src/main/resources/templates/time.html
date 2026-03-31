@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Current Time</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            background: #f5f7fb;
+        }
+        .card {
+            background: #ffffff;
+            padding: 32px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+        .time {
+            font-size: 32px;
+            font-weight: 700;
+            margin-top: 12px;
+        }
+        .hint {
+            margin-top: 12px;
+            color: #666666;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Поточний час</h1>
+    <div class="time">
+        <span th:text="${currentDateTime}"></span>
+        <span th:text="${timezone}"></span>
+    </div>
+    <div class="hint">GET /time</div>
+</div>
+</body>
+</html>
